@@ -34,10 +34,10 @@ Bleacon.startScanning();
 ## Json Object example
 ```js
 var jsonObj = {
-				type: 'raspResponse',
-				username: getUser(),
-				latitude: getLat(),
-				longitude: getLong(),
-				light: getLight()
-			};
+    type: 'raspResponse',
+    username: getUser(),
+    latitude: getLat(),
+    longitude: getLong(),
+    light: getLight()
+};
 ```
