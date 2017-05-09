@@ -26,4 +26,4 @@
 - Ubuntu 64x
 - Raspberry pi 2+
 
-![q](https://github.com/RaspberryHelper/Raspberry-Helper/tree/master/img/1.jpg)
+![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/1.jpg)
