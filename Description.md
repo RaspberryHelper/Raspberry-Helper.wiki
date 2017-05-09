@@ -25,3 +25,5 @@
 - Android 6.0.1 ver +
 - Ubuntu 64x
 - Raspberry pi 2+
+
+![q](https://github.com/RaspberryHelper/Raspberry-Helper/tree/master/img/1.jpg)
