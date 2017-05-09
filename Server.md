@@ -57,5 +57,6 @@ var server = net.createServer(function(socket) {
 }
 ```
 
-
-
+## Start
+To execute server : 'node app.js'
+To exit server : 'ctrl + c'
