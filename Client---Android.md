@@ -40,3 +40,6 @@ dependencies {
     compile 'com.google.android.gms:play-services:8.4.0'
 }
 ```
+
+## Structure
+![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/4.JPG)
