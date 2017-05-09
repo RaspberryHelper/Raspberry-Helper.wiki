@@ -27,7 +27,7 @@
 - Raspberry pi 2+
 
 ## System structure
-![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/3.jpg)
+![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/3.JPG)
 
 ## Hardware structure
 ![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/1.jpg)
