@@ -30,3 +30,14 @@ Bleacon.startAdvertising('e2c56db5dffb48d2b060d0f5a71096e0', 0, 0, -59);
 Bleacon.startAdvertising('abcd', 0, 0, -59);
 Bleacon.startScanning();
 ```
+
+## Json Object example
+```js
+var jsonObj = {
+				type: 'raspResponse',
+				username: getUser(),
+				latitude: getLat(),
+				longitude: getLong(),
+				light: getLight()
+			};
+```
