@@ -20,3 +20,8 @@
 - For mobile app : android, google map api, google push message
 - For raspberry pi : python, javascript, bluetooth module, GPS module, beacon
 - For server : Node.js, Java, C++, Atom, Eclipse, Visual studio
+
+## Installation Environment
+- Android 6.0.1 ver +
+- Ubuntu 64x
+- Raspberry pi 2+
