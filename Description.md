@@ -26,6 +26,9 @@
 - Ubuntu 64x
 - Raspberry pi 2+
 
+## System structure
+![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/3.jpg)
+
 ## Hardware structure
 ![q](https://github.com/RaspberryHelper/Raspberry-Helper/blob/master/img/1.jpg)
 
