@@ -8,7 +8,11 @@
 - Using raspberry pi, beacon, android app, linux server, svm
 
 ## Function
-- 
+- Notify the people around when the rescue request comes
+- Contact the rescue when the house is empty for a long time through data analysis
+- Write reviews after giving help
+- Analyze the remaining reviews, and provide helpful information in the next rescue request
+- Request rescue via SNS such as Twitter
 
 ## Details of the system
 - Bluetooth communication between hardware and beacons
